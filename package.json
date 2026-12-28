@@ -1,16 +1,17 @@
 {
   "name": "hathor",
-  "version": "1.0.0",
-  "build_date": "23-03-2025",
+  "version": "2.0.0",
+  "build_date": "27-12-2026",
   "build_name": "cow",
   "private": "true",
-  "description": "O Projeto Hathor é um plugin experimental e opcional desenvolvido em Ballerina para o Projeto Íris. Ele foi criado para permitir a implementação de qualquer funcionalidade de Ballerina, integrando-se a Íris sem a necessidade de modificar o código principal e aprender Node.js (JavaScript).",
+  "description": "Plugin em Ballerina para a Iris 2.0: recebe mensagens por Socket.IO e usa os recursos da Iris pela API REST.",
   "main": "main.bal",
   "scripts": {
-    "start": "bal run"
+    "start": "JAVA_TOOL_OPTIONS=-Dfile.encoding=UTF-8 bal run",
+    "setup": "bal build"
   },
   "author": "KillovSky",
-  "documentation": "https://github.com/KillovSky/Hathor/wiki",
+  "documentation": "https://github.com/KillovSky/Hathor/tree/main/docs",
   "homepage": "https://github.com/KillovSky/Hathor",
   "repository": {
     "type": "git",
@@ -38,7 +39,6 @@
   ],
   "devDependencies": {},
   "directories": {
-    "modules": "modules",
-    "settings": "settings"
+    "doc": "docs"
   }
 }
